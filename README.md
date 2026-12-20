@@ -1,36 +1,25 @@
-<div align="center">
+# Miiko
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=180&section=header&text=Miiko&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=homelab%20%E2%80%A2%20self-hosting%20%E2%80%A2%20local%20AI&descSize=18&descAlignY=58" alt="Miiko — homelab, self-hosting, local AI" />
+I run a homelab the way you'd run a small production environment: declarative stacks, health-checked services, real backups, documented rollbacks.
 
-[![Profile views](https://komarev.com/ghpvc/?username=miiko1&style=flat-square&color=1e3a5f&label=profile+views)](https://github.com/miiko1)
+- **Platform** — Proxmox VE, Docker / Compose, Caddy as the single reverse proxy, Synology NAS for storage
+- **Services** — Gitea (git), Keycloak (SSO), Immich (photos), Outline + Logseq (notes), Jellyfin + arr stack (media), Uptime Kuma, Wazuh (SIEM)
+- **Local AI** — LLM inference on AMD hardware via ROCm; no cloud APIs in the loop
+- **Writing** — build notes and post-mortems at [home.miikonet.net](https://home.miikonet.net)
 
-</div>
-
-## 🚀 About me
-
-- 🏠 I run a full **homelab** — Proxmox VE, Docker, Caddy, Gitea, and a Synology NAS
-- 🐳 Everything is self-hosted: media (*arr-stack*), photos (Immich), notes (Logseq, Outline), auth (Keycloak), git (Gitea)
-- 🤖 I run **local LLM inference** on AMD hardware with ROCm — no cloud required
-- 📝 I write about the whole setup at [home.miikonet.net](https://home.miikonet.net)
-
-## 🛠️ Tech I work with
-
-`Proxmox VE` · `Docker` · `Docker Compose` · `Caddy` · `Gitea` · `Synology DSM` · `Arch / CachyOS` · `ROCm` · `bash`
-
-## 📌 Featured work
+## Selected work
 
 | Repository | What it is |
 | --- | --- |
-| [arr-stack](https://github.com/miiko1/arr-stack) | Docker Compose media stack — Prowlarr, Radarr, Sonarr, Jellyfin, Seerr |
-| [docker-compose-best-practices](https://github.com/miiko1/docker-compose-best-practices) | Production-ready Compose v2 template and conventions |
-| [Documentation-best-practices-for-GitHub-and-Gitea](https://github.com/miiko1/Documentation-best-practices-for-GitHub-and-Gitea) | Practical guide to repo docs that work on GitHub *and* Gitea |
-| [pelican-panel](https://github.com/miiko1/pelican-panel) | Homelab panel project |
+| [docker-compose-best-practices](https://github.com/miiko1/docker-compose-best-practices) | Reusable Compose v2 template and the conventions every stack here follows |
+| [arr-stack](https://github.com/miiko1/arr-stack) | Media automation: Prowlarr, Radarr, Sonarr, Jellyfin, Seerr |
+| [wazuh](https://github.com/miiko1/wazuh) | Single-node Wazuh SIEM — manager, indexer, dashboard, TLS between components |
+| [tirreno](https://github.com/miiko1/tirreno) | Open-source threat detection framework on PostgreSQL |
+| [Documentation-best-practices-for-GitHub-and-Gitea](https://github.com/miiko1/Documentation-best-practices-for-GitHub-and-Gitea) | Repo documentation that renders correctly on both forgehosts |
+| [kali](https://github.com/miiko1/kali) | Minimal, persistent Kali container for security testing |
 
-## 📊 GitHub stats
+## How I operate
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=miiko1&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miiko1&layout=compact&hide_border=true" alt="Top languages" />
-
-</div>
+- One `compose.yaml` per service, pinned image tags, health checks on everything long-running.
+- Backups and a rollback path before any change; snapshots over hope.
+- Every stack ships a README detailed enough to rebuild it from a clean machine.
