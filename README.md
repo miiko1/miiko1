@@ -6,9 +6,7 @@
 
 </div>
 
-Hi, I'm Miiko — I've never held the title *infrastructure engineer*; I've just been doing the work at home ever since.
-My homelab is my practice ground: a production-shaped stack on Proxmox, hardened, monitored, and documented
-like a stranger depends on it. Because eventually, one will.
+Hi, I'm an IT professional and I like building things.
 
 ## 🧰 What I reach for
 
