@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=180&section=header&text=Miiko&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Infrastructure%2C%20security&descSize=18&descAlignY=58" alt="Miiko — infrastructure and security" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=180&section=header&text=Miiko&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Infrastructure%20%E2%80%A2%20security&descSize=18&descAlignY=58" alt="Miiko — infrastructure and security" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=miiko1&style=flat-square&color=FFB000&label=views)
 
