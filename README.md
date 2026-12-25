@@ -40,31 +40,6 @@ like a stranger depends on it. Because eventually, one will.
 
 ![3D contribution graph](./profile-3d-contrib/profile-green-animate.svg)
 
-## 📌 Selected work
-
-| Repository | What it is |
-| --- | --- |
-| [wazuh](https://github.com/miiko1/wazuh) | Single-node SIEM — manager, indexer, dashboard, TLS between components |
-| [tirreno](https://github.com/miiko1/tirreno) | Open-source threat detection framework on PostgreSQL |
-| [kali](https://github.com/miiko1/kali) | Minimal, persistent Kali container for security testing |
-| [docker-compose-best-practices](https://github.com/miiko1/docker-compose-best-practices) | Reusable Compose v2 template and the conventions every stack here follows |
-
-## 🌱 Currently
-
-- 🗺️ **TREK** — self-hosted travel planner; Thailand 2027 loaded with 64 mapped places
-- 🤖 **radiance** — local LLM stack on AMD/ROCm, benchmarked and tuned until it behaved
-- 🔐 **SIEM & hardening** — Wazuh rule tuning, loopback-only admin surfaces, less open by default
-
-## 🛠️ How I operate
-
-- **Backups before changes.** Snapshot or dump first, rollback path written down before anything gets touched.
-- **Declarative everything.** Compose files in git, pinned image tags, no snowflake hosts.
-- **Health checks on everything long-running.** Port-open is not ready — probe real readiness.
-- **One change at a time.** If two changes break it, you won't know which.
-- **Document as I go.** Every stack ships a README good enough to rebuild from a clean machine.
-
-The lab and prod are the same machine, so the lab gets the same rigor.
-
 ## ✉️ Contact
 
 - 📝 Writing & build notes: [home.miikonet.net](https://home.miikonet.net)
