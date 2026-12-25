@@ -1,14 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=180&section=header&text=Miiko&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=infra%20%E2%80%A2%20security%20%E2%80%A2%20self-hosted%20everything&descSize=18&descAlignY=58" alt="Miiko — infra, security, self-hosted everything" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=180&section=header&text=Miiko&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=infra%20%E2%80%A2%20security%20%E2%80%A2%20self-hosted%20everything&descSize=18&descAlignY=58" alt="Miiko — infrastructure and security" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=miiko1&style=flat-square&color=FFB000&label=views)
 
 </div>
-
-Hi, I'm an IT professional and I like building things.
-
-## 🧰 What I reach for
+## 🧰 Built so far
 
 **Infra**
 ![Proxmox](https://img.shields.io/badge/Proxmox-1a1a1a?style=for-the-badge&logo=proxmox&logoColor=1a1a1a&labelColor=FFB000)
